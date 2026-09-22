@@ -27,15 +27,25 @@ My main areas of interest and practice include:
 
 ## Projects
 
-- SQL Server DBA Toolkit
-- SQL Server Performance Lab
-- Hospital Information System
-- Hospital BI Dashboard
-- n8n Automation Lab
+- [SQL Server DBA Toolkit](https://github.com/BehnamFekri/sql-server-dba-toolkit)
+- [SQL Server Performance Lab](https://github.com/BehnamFekri/sql-server-performance-lab)
+- [Hospital Information System](https://github.com/BehnamFekri/hospital-information-system)
+- [Hospital BI Dashboard](https://github.com/BehnamFekri/hospital-bi-dashboard)
+- [n8n Automation Lab](https://github.com/BehnamFekri/n8n-automation-lab)
 
 ## Learning & Development
 
 I use GitHub to document practical database, automation and healthcare IT projects, experiments and reusable tools.
+
+## Public Portfolio Roadmap
+
+The portfolio is being built around practical, sanitized projects:
+
+1. SQL Server DBA and operational tooling
+2. SQL Server performance investigation labs
+3. Generic Hospital Information System concepts
+4. Hospital BI and KPI dashboard architecture
+5. n8n automation patterns
 
 ## Disclaimer
 
