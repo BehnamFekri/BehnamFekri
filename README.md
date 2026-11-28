@@ -3,6 +3,8 @@
 SQL Server DBA | HIS & Healthcare IT
 
 ## About Me
+Current side project: BeniTTS_VTS, an offline Persian reader for Android (Kotlin, Jetpack Compose). Version 1.5 keeps dictation in a separate process and stores the speech module under Documents so it survives reinstall.
+
 
 I am an IT professional with extensive experience in Hospital Information Systems (HIS), SQL Server databases, database administration and healthcare IT.
 
@@ -26,6 +28,9 @@ My main areas of interest and practice include:
 - Automation
 
 ## Projects
+
+- [BeniTTS_VTS](https://github.com/BehnamFekri/BeniTTS-Updates/releases) — offline Persian text-to-speech on Android. Speech models stay on the phone. The dictation pack is downloaded separately and kept in Documents.
+
 
 - [SQL Server DBA Toolkit](https://github.com/BehnamFekri/sql-server-dba-toolkit)
 - [SQL Server Performance Lab](https://github.com/BehnamFekri/sql-server-performance-lab)
